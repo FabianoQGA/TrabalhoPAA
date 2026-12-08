@@ -1,6 +1,6 @@
 # Trabalho de PAA
 
-Enunciado no arquivo "2026-2-assignment-1.pdf"
+Enunciado no arquivo "2026-2-assignment-1.pdf", para consultas futuras.
 
 ## Integrantes
 
@@ -23,3 +23,11 @@ Rafael Nascimento Jardim
 ## Código
 
 Arquivo "mochila.cpp"
+
+## Artigo
+
+Pasta "Artigo", contendo pdf do artigo e todo material LaTeX.
+
+## Instâncias usadas
+
+Na pasta "entradas e instâncias", todas instâncias usadas para processamento de resultados, testes e análise estão presentes.

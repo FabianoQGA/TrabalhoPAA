@@ -1,0 +1,7 @@
+﻿Instâncias da Tabela 1 do trabalho de Mochila 0/1
+
+caixas_por_instancia.csv reúne todas as caixas. Cada linha identifica a instância, a capacidade do caminhão, o número da caixa na ordem de entrada, seu peso em kg e seu frete em reais. O separador de colunas é o ponto e vírgula.
+
+Na pasta entradas, cada arquivo .txt pode ser lido diretamente por mochila.cpp. A primeira linha contém o número de caixas e a capacidade do caminhão em kg. Cada linha seguinte contém o peso em kg e o frete em reais de uma caixa, nessa ordem. A primeira dessas linhas corresponde à caixa 1.
+
+As instâncias foram exportadas na ordem em que o benchmark as usa. As cinco medições de cada caso utilizam a mesma entrada.
